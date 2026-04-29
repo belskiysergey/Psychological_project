@@ -1,0 +1,475 @@
+body {
+    transition: 0.2s;
+    color: #000000c9;
+}
+
+ul { list-style-type: none; }
+a { text-decoration: none; }
+a:hover { cursor: pointer; }
+
+h1 {
+    text-align: center;
+    font-size: 85px;
+    font-weight: 700;
+    position: relative;
+    z-index: 2;
+}
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+/* Шапка */
+
+.header {
+    background-color: #ffffff;
+    display: flex;
+    color: #000000;
+    justify-content: space-around;
+    align-items: center;
+    height: 52px;
+    padding: 0px 10px;
+    box-shadow: 4px 0px 4px #80808036;
+}
+
+.logo {
+    color: black;
+}
+
+.navigation {
+    list-style-type: none;
+    display: flex;
+    height: inherit;
+    align-items: center;
+}
+
+.navigation li {
+    margin: 0 20px;
+    height: inherit;
+    align-content: center;
+    padding: 0px 15px;
+    cursor: pointer;
+}
+
+.navigation li:hover {
+    background-color: #c1f4ff;
+}
+
+.banner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: url(../img/png-klev-club-rxgu-p-psikhologiya-png-15.png) 0px 0px no-repeat;
+    padding-top: 20px;
+    position: relative;
+}
+
+.banner::after {
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 100%;
+    box-shadow: 0px 0px 2px 1px #ffffff;
+}
+
+.banner img {
+    max-height: 100%;
+    max-width: 100%;
+    min-width: 20%;
+    min-height: inherit;
+}
+
+.banner-info {
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 150px;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding: 0px 35px;
+}
+
+.banner-info-block {
+    margin-bottom: 35px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.banner-info-block__text {
+    line-height: 30px;
+}
+
+.record-button {
+    width: 300px;
+    height: 50px;
+    border-width: 0px;
+    border-radius: 25px;
+    background-color: #c46375;
+    color: #f3f3f3;
+    font-size: 20px;
+    font-weight: 700;
+    box-shadow: #5f252e 0px 2px 3px;
+    cursor: pointer;
+    margin: 0px auto;
+}
+
+.record-button:hover {
+    background-color: #a45060;
+}
+
+.record-button:active {
+    background-color: #862a3b;
+}
+
+/* .services {
+    background: url(../img/png-klev-club-rxgu-p-psikhologiya-png-15.png) 0px -972px no-repeat;
+} */
+
+.services-head {
+    text-align: center;
+    padding: 150px 0px 200px 0px;
+    position: relative;
+}
+
+.services-head::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0px;
+    width: 100%;
+    height: 59%;
+    background: #edfaff url(../img/png-clipart-bow-tie-necktie-clothing-accessories-butterfly-fashion-others-miscellaneous-sport-thumbnail-removebg-preview.png) center 100px no-repeat;
+    background-size: 160px;
+}
+
+.services-head::before {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 41%;
+    background: linear-gradient(180deg, #c2a1ff00, #d6ffb000, #edfaff);
+}
+
+.profession {
+    position: relative;
+    font-size: 37px;
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: 15px;
+    margin-top: -7px;
+    z-index: 2;
+}
+
+.box-text {
+    margin-bottom: 25px;
+}
+
+.read-more {
+    width: 180px;
+    height: 35px;
+    font-size: 16px;
+    background-color: #e4cdaf;
+    border: 1px solid #00000029;
+    border-radius: 10px;
+}
+
+.read-more:hover { background-color: #efaa50; }
+.read-more:active { background-color: #b07d3b; }
+
+/* Блок предлагаемых услуг */
+
+.services-container {
+    width: 100%;
+}
+
+.services-container__top {
+    display: flex;
+}
+
+.box {
+    flex: 0 0 25%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 60px;
+    box-sizing: border-box;
+    height: 450px;
+
+}
+
+.box:nth-child(1) { background: #dcd6d6; }
+.box:nth-child(2) { background: #e8e6e6; }
+.box:nth-child(3) { background: #efd7cf; }
+.box:nth-child(4) { background: #d9b8a3; }
+
+.services-container__bottom {
+    display: flex;
+    min-height: 400px;
+}
+
+.block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.block-left {
+    flex: 0 0 50%;   /* большой блок */
+    background: #f1f1f1;
+    padding: 0px 60px;
+    box-sizing: border-box;
+}
+
+.block-image {
+    flex: 0 0 25%;
+}
+
+.block-right {
+    flex: 0 0 25%;
+    background: #e6e0e0;
+    padding: 0px 60px;
+    box-sizing: border-box;
+}
+
+.block-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 900px) {
+
+    .services-container__top {
+        flex-wrap: wrap;
+    }
+
+    .box {
+        flex: 0 0 50%;
+    }
+
+    .services-container__bottom {
+        flex-direction: column;
+    }
+
+    .block-left,
+    .block-image,
+    .block-right {
+        flex: none;
+        width: 100%;
+    }
+
+    .block-image {
+        height: 300px;
+    }
+}
+
+/* end */
+/* Моя специализация */
+
+.specialty {
+    box-sizing: border-box;
+    padding: 80px 0px;
+    /* background: linear-gradient(180deg, #edfaff, #c2a1ff00, #d6ffb000); */
+}
+
+.specialty-head {
+    margin-bottom: 80px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.specialty-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.specialty-container__box {
+    width: 400px;
+    height: 100px;
+    box-sizing: border-box;
+    text-align: center;
+    align-content: center;
+    border: 1px solid #00000029;
+    /* border-radius: 50%; */
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+
+/* 
+.aliceblue {
+    background-color: rgb(0 255 29 / 4%); 
+}
+
+.aliceblue:hover {
+    background-color: rgba(0, 255, 30, 0.647); 
+}
+
+.beige { 
+    background: rgb(255 0 0 / 6%);
+}
+
+.beige:hover {
+    background: rgba(255, 0, 0, 0.644);
+}
+
+.antiquewhite { 
+    background-color: rgb(159 0 255 / 4%);
+}
+
+.antiquewhite:hover {
+    background-color: rgba(157, 0, 255, 0.669);
+}
+
+.darkseagreen {
+    background-color: rgb(205 220 57 / 7%);
+}
+
+.darkseagreen:hover {
+    background-color: rgba(204, 220, 57, 0.705);
+}
+
+.gainsboro {
+    background-color: rgba(153, 150, 96, 0.332);
+}
+
+.gainsboro:hover {
+    background-color: rgba(166, 255, 1, 0.761);
+}
+
+.powderblue { 
+    background-color: rgb(255 152 0 / 3%);
+}
+
+.powderblue:hover { 
+    background-color: rgba(255, 153, 0, 0.685);
+}
+
+.azure {
+    background-color: rgb(3 169 244 / 8%);
+}
+
+.azure:hover {
+    background-color: rgba(3, 168, 244, 0.706);
+}
+
+.darksalmon { 
+    background-color: rgb(173 0 123 / 4%);
+}
+
+.darksalmon:hover { 
+    background-color: rgba(173, 0, 124, 0.667);
+}
+
+.lightpink { 
+    background-color: rgb(9 0 255 / 3%);
+}
+
+.lightpink:hover { 
+    background-color: rgba(8, 0, 255, 0.692);
+}
+
+.plum { 
+    background-color: rgba(165, 0, 0, 0.176);
+}
+
+.plum:hover { 
+    background-color: rgb(171, 0, 0);
+} */
+
+/* Частые вопросы */
+
+.faq-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.faq-container__block {
+    width: 40%;
+}
+
+details {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+details:hover {
+  background: #f1f1f1;
+}
+
+/* заголовок */
+summary {
+  font-weight: 600;
+  font-size: 18px;
+  list-style: none;
+}
+
+/* убираем стандартную стрелку */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* кастомная стрелка */
+summary::after {
+  content: "+";
+  float: right;
+  transition: 0.3s;
+}
+
+/* при открытии */
+details[open] summary::after {
+  content: "–";
+}
+
+details p {
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* end */
+
+
+
+
+
+.footer {
+    background-color: darkolivegreen;
+    height: 300px;
+}
+
+/* --------------------------------------------------------- */
+
+
+
+
