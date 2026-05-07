@@ -1,507 +1,248 @@
-body {
-    transition: 0.2s;
-    color: #000000c9;
+a {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  color: rgb(0, 0, 0);
 }
 
-ul { list-style-type: none; }
-a { text-decoration: none; }
-a:hover { cursor: pointer; }
+i {
+  color: white;
+}
+i:hover {
+  color: rgb(0, 0, 0);
+}
 
 h1 {
-    text-align: center;
-    font-size: 85px;
-    font-weight: 700;
-    position: relative;
-    z-index: 2;
+  font-size: 60px;
+  font-weight: 700;
 }
 
 h2 {
-    text-align: center;
-    font-size: 50px;
-    font-weight: 700;
-    margin-bottom: 10px;
+  font-size: 34px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 50px;
 }
 
 h3 {
-    text-align: center;
-    font-weight: 700;
-    font-size: 24px;
-    margin-bottom: 22px;
+  font-size: 18px;
+  font-weight: 700;
 }
 
-p {
-    margin-bottom: 10px;
-    hyphens: auto;
+h4 {
+  text-align: center;
+  font-size: 20px;
 }
-
-/* Шапка */
 
 .header {
-    background-color: #ffffff;
-    display: flex;
-    color: #000000;
-    justify-content: space-around;
-    align-items: center;
-    height: 52px;
-    padding: 0px 10px;
-    box-shadow: 4px 0px 4px #80808036;
+  display: flex;
+  position: absolute;
+  z-index: 3;
+  justify-content: space-between;
+  align-items: center;
+  width: -webkit-fill-available;
+  width: -moz-available;
+  width: stretch;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0px -3px 4px 1px black;
+}
+.header-indents {
+  padding: 0px 10px 0px 10px;
+}
+.header .logo {
+  width: 40px;
+  height: 60px;
+  cursor: pointer;
+}
+.header .navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 700px;
+  transition: 0.3s;
+}
+.header .social-media {
+  font-size: 21px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  width: 135px;
 }
 
-.logo {
-    color: black;
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
-
-.navigation {
-    list-style-type: none;
-    display: flex;
-    height: inherit;
-    align-items: center;
+.hero .hero__video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
-
-.navigation li {
-    margin: 0 20px;
-    height: inherit;
-    align-content: center;
-    padding: 0px 15px;
-    cursor: pointer;
+.hero .hero__content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  border-radius: 10px;
+  background-color: rgba(100, 121, 114, 0.58);
 }
-
-.navigation li:hover {
-    background-color: #c1f4ff;
+.hero .hero__content-indents {
+  padding: 20px 40px 40px 40px;
 }
-
-.banner {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    background: url(../img/png-klev-club-rxgu-p-psikhologiya-png-15.png) 0px 0px no-repeat;
-    padding-top: 20px;
-    position: relative;
+.hero p {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
 }
-
-.banner::after {
-    content: '';
-    position: absolute;
-    bottom: 0px;
-    left: 0px;
-    width: 100%;
-    box-shadow: 0px 0px 2px 1px #ffffff;
-}
-
-.banner img {
-    max-height: 100%;
-    max-width: 100%;
-    min-width: 20%;
-    min-height: inherit;
-}
-
-.banner-info {
-    width: 500px;
-    display: flex;
-    justify-content: space-evenly;
-    margin-bottom: 150px;
-    flex-wrap: wrap;
-    border-radius: 12px;
-    box-sizing: border-box;
-    padding: 0px 35px;
-}
-
-.banner-info-block {
-    margin-bottom: 35px;
-    text-align: center;
-    font-size: 22px;
-}
-
-.banner-info-block__text {
-    line-height: 30px;
-}
-
-.record-button {
-    width: 300px;
-    height: 50px;
-    border-width: 0px;
-    border-radius: 25px;
-    background-color: #c46375;
-    color: #f3f3f3;
-    font-size: 20px;
-    font-weight: 700;
-    box-shadow: #5f252e 0px 2px 3px;
-    cursor: pointer;
-    margin: 0px auto;
-}
-
-.record-button:hover {
-    background-color: #a45060;
-}
-
-.record-button:active {
-    background-color: #862a3b;
-}
-
-.services {
-    background-color: #edfaff;
-}
-
-.services-head {
-    text-align: center;
-    padding: 150px 0px 200px 0px;
-    position: relative;
-}
-
-.services-head::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0px;
-    width: 100%;
-    height: 59%;
-    background: #edfaff url(../img/png-clipart-bow-tie-necktie-clothing-accessories-butterfly-fashion-others-miscellaneous-sport-thumbnail-removebg-preview.png) center 100px no-repeat;
-    background-size: 160px;
-}
-
-.services-head::before {
-    content: '';
-    position: absolute;
-    top: 0px;
-    left: 0px;
-    width: 100%;
-    height: 41%;
-    background: linear-gradient(180deg, #c2a1ff00, #d6ffb000, #edfaff);
-}
-
-.profession {
-    position: relative;
-    font-size: 37px;
-    font-weight: 700;
-    font-style: italic;
-    letter-spacing: 15px;
-    margin-top: -7px;
-    z-index: 2;
-}
-
-.box-text {
-    margin-bottom: 25px;
-}
-
-.read-more {
-    width: 180px;
-    height: 35px;
-    font-size: 16px;
-    background-color: #e4cdaf;
-    border: 1px solid #00000029;
-    border-radius: 10px;
-}
-
-.read-more:hover { background-color: #efaa50; }
-.read-more:active { background-color: #b07d3b; }
-
-/* Блок предлагаемых услуг */
-
-.services-container {
-    width: 100%;
-}
-
-.services-container__top {
-    display: flex;
-}
-
-.box {
-    flex: 0 0 25%;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 0px 60px;
-    box-sizing: border-box;
-    height: 450px;
-
-}
-
-.box:nth-child(1) { background: #dcd6d6; }
-.box:nth-child(2) { background: #e8e6e6; }
-.box:nth-child(3) { background: #efd7cf; }
-.box:nth-child(4) { background: #d9b8a3; }
-
-.services-container__bottom {
-    display: flex;
-    min-height: 400px;
-}
-
-.block {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-}
-
-.block-left {
-    flex: 0 0 50%;   /* большой блок */
-    background: #f1f1f1;
-    padding: 0px 60px;
-    box-sizing: border-box;
-}
-
-.block-image {
-    flex: 0 0 25%;
-}
-
-.block-right {
-    flex: 0 0 25%;
-    background: #e6e0e0;
-    padding: 0px 60px;
-    box-sizing: border-box;
-}
-
-.block-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-@media (max-width: 900px) {
-
-    .services-container__top {
-        flex-wrap: wrap;
-    }
-
-    .box {
-        flex: 0 0 50%;
-    }
-
-    .services-container__bottom {
-        flex-direction: column;
-    }
-
-    .block-left,
-    .block-image,
-    .block-right {
-        flex: none;
-        width: 100%;
-    }
-
-    .block-image {
-        height: 300px;
-    }
-}
-
-/* end */
-/* Моя специализация */
-
-.specialty {
-    box-sizing: border-box;
-    padding: 80px 0px;
-    /* background: linear-gradient(180deg, #edfaff, #c2a1ff00, #d6ffb000); */
-}
-
-.specialty-head {
-    margin-bottom: 80px;
-}
-
-.specialty-name {
-    font-size: 17px;
-    line-height: 24px;
-    padding: 40px 15px 20px 15px;
-}
-
-.subtitle {
-    text-align: center;
-    font-size: 18px;
-    font-style: italic;
-}
-
-.specialty-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    align-items: stretch;
-}
-
-.specialty-container__box {
-    width: 400px;
-    box-sizing: border-box;
-    border: 1px solid #00000029;
-    font-size: 23px;
-    transition: 0.3s;
-}
-
-
-/* 
-.aliceblue {
-    background-color: rgb(0 255 29 / 4%); 
-}
-
-.aliceblue:hover {
-    background-color: rgba(0, 255, 30, 0.647); 
-}
-
-.beige { 
-    background: rgb(255 0 0 / 6%);
-}
-
-.beige:hover {
-    background: rgba(255, 0, 0, 0.644);
-}
-
-.antiquewhite { 
-    background-color: rgb(159 0 255 / 4%);
-}
-
-.antiquewhite:hover {
-    background-color: rgba(157, 0, 255, 0.669);
-}
-
-.darkseagreen {
-    background-color: rgb(205 220 57 / 7%);
-}
-
-.darkseagreen:hover {
-    background-color: rgba(204, 220, 57, 0.705);
-}
-
-.gainsboro {
-    background-color: rgba(153, 150, 96, 0.332);
-}
-
-.gainsboro:hover {
-    background-color: rgba(166, 255, 1, 0.761);
-}
-
-.powderblue { 
-    background-color: rgb(255 152 0 / 3%);
-}
-
-.powderblue:hover { 
-    background-color: rgba(255, 153, 0, 0.685);
-}
-
-.azure {
-    background-color: rgb(3 169 244 / 8%);
-}
-
-.azure:hover {
-    background-color: rgba(3, 168, 244, 0.706);
-}
-
-.darksalmon { 
-    background-color: rgb(173 0 123 / 4%);
-}
-
-.darksalmon:hover { 
-    background-color: rgba(173, 0, 124, 0.667);
-}
-
-.lightpink { 
-    background-color: rgb(9 0 255 / 3%);
-}
-
-.lightpink:hover { 
-    background-color: rgba(8, 0, 255, 0.692);
-}
-
-.plum { 
-    background-color: rgba(165, 0, 0, 0.176);
-}
-
-.plum:hover { 
-    background-color: rgb(171, 0, 0);
-} */
-
-/* Образование */
-.education-wrap {
-    width: 87%;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-}
-
-.education-text {
-    width: 650px;
-}
-
-.gallery {
-    width: 650px;
-    height: inherit;
-    border: 1px solid black;
-}
-
-/* Слайдер */
-
-
-/* end */
-
-
-
-/* Частые вопросы */
-
-.faq-container {
-    display: flex;
-    justify-content: space-evenly;
-    margin-top: 50px;
-    margin-bottom: 50px;
-}
-
-.faq-container__block {
-    width: 40%;
-}
-
-details {
-  background: #f9f9f9;
-  border-radius: 12px;
-  padding: 20px;
-  margin-bottom: 15px;
+.hero .sign-up {
+  z-index: 3;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 15px 30px 15px 30px;
+  background-color: rgba(184, 126, 78, 0.5215686275);
+  border-radius: 10px;
   cursor: pointer;
   transition: 0.3s;
 }
-
-details:hover {
-  background: #f1f1f1;
+.hero .sign-up:hover {
+  background-color: rgb(184, 126, 78);
+}
+.hero .sign-up-indents {
+  margin-top: 50px;
 }
 
-/* заголовок */
-summary {
-  font-weight: 600;
-  font-size: 18px;
-  list-style: none;
-}
-
-/* убираем стандартную стрелку */
-summary::-webkit-details-marker {
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   display: none;
+  z-index: 1000;
+}
+.modal.active {
+  display: block;
+}
+.modal__overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+.modal__content {
+  position: relative;
+  max-width: 500px;
+  margin: 10% auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  z-index: 2;
+}
+.modal__close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.modal h4 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.modal form input, .modal form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.modal form button {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
-/* кастомная стрелка */
-summary::after {
-  content: "+";
-  float: right;
-  transition: 0.3s;
+.about {
+  padding: 40px 0px;
 }
 
-/* при открытии */
-details[open] summary::after {
-  content: "–";
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 1280px;
+}
+.about-container__text {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.about-container__text p {
+  text-align: justify;
+}
+.about-container__text ul {
+  list-style-type: disclosure-closed;
+  margin-left: 19px;
+}
+.about-container__block {
+  width: 640px;
 }
 
-details p {
-  margin-top: 15px;
-  color: #555;
-  line-height: 1.6;
+.read-more {
+  display: table;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 8px 40px;
+  background-color: #ab8362;
+  border-radius: 10px;
+}
+.read-more:hover {
+  background-color: #916b4b;
+  color: #ffffff;
+}
+.read-more:active {
+  background-color: #b56929;
+  color: #ffffff;
 }
 
-/* end */
-
-
-
-
-
-.footer {
-    background-color: darkolivegreen;
-    height: 300px;
+.services {
+  padding: 40px 0px;
 }
-
-/* --------------------------------------------------------- */
-
-
-
+.services .container {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width: 1280px;
+}
+.services .container__box {
+  width: 500px;
+}
+.services img {
+  width: 500px;
+  height: 300px;
+}
+.services p {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  text-align: justify;
+}/*# sourceMappingURL=style.css.map */
